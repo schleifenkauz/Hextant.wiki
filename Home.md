@@ -1,4 +1,5 @@
-Welcome to the Hextant wiki!
+# Welcome to the Hextant wiki!
 
-This wiki is divided into three parts.
-The first part is about using Hextant. It explains
+* To get an idea on how Hextant works read [this](https://github.com/NKb03/Hextant/wiki/what-is-a-structural-editor)
+* To try out Hextant read [this](https://github.com/NKb03/Hextant/wiki/The-calculator-example)
+* To learn how to extend Hextant, please wait until I have written documentation on it (:
