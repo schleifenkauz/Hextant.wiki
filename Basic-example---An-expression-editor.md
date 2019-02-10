@@ -2,8 +2,8 @@ In this tutorial, we will build an editor for arithmetic expressions, which can 
 The tutorial is divided into three parts: 
 - The model: Building and combining Editables
 - The view: Displaying the models
-- The editor (controller): Communication between view and model
-The full source code is available [here](https://github.com/NKb03/Hextant/tree/master/hextant-expr).
+- The editor (controller): Communication between view and model  
+The full source code is available [here]. (https://github.com/NKb03/Hextant/tree/master/hextant-expr).
 ## The Editables
 As you may have noticed by the names of the chapters, Hextants architecture strongly resembles the Model-View-Controllers pattern. In Hextant the *Editables*
 represent the model. Editables holds different values that they combine into the Abstract-Syntax-Tree being edited. As this sounds pretty abstract it would be good to see an actual example of an Editables. Let's take an `EditableIntLiteral`.
