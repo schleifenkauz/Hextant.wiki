@@ -1,3 +1,5 @@
+This article is currently being revised, since the API of Hextant changed.
+<!---
 In this tutorial, we will build an editor for arithmetic expressions, which can be used as a calculator.
 The tutorial is divided into three parts: 
 - The model: Building and combining Editables
@@ -74,3 +76,4 @@ expr = INT_LITERAL | operator_application
 ```
 Notice that for each definition in the BNF we have one Editable-class. One for int literals, one for operators, one for operator applications and one  for the definition of `expr` which an alternative between either an int literal or an operator application. When designing the Editables it is very advisable to first write down the BNF and then implement one Editable for each definition.
 I can even think of a tool that automatically generates classes from the BNF-notation.
+--->
