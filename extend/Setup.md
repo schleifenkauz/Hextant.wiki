@@ -51,4 +51,4 @@ compileTestKotlin {
 }
 ````
 
-To learn about the basic architecture of Hextant go to the [next](Architcture.md) page. 
+To learn about the basic architecture of Hextant go to the [next](Architecture) page. 

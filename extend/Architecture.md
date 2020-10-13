@@ -8,7 +8,8 @@ and trigger the different interactions of the editor when the user interacts wit
 All the editor views of one particular editor stay in sync,
 because when one of those views triggers an interaction,
 the editor notifies all of his views of the resulting change.  
-![Image couldn't be loaded](mvc.png)    
+![Image couldn't be loaded](extend/mvc.png)    
+
 Note that there is no arrow from the AST-node to one of the other components.
 This means that the syntax-model can be developed separately from the editors and editor views.  
 In Hextant all editors have to implement the generic interface ``hextant.core.Editor<R>``.
@@ -100,7 +101,7 @@ The editor is displayed as a button showing the current count and incrementing i
 To let Hextant know, that instances of `CounterEditor` should be displayed with a `CounterEditorControl`,
 the constructor is annotated with the `@ProvideImplementation` annotation.
 In fact, this is just a specific use case of a much more general mechanism implemented by Hextant,
-about which you can learn in [this](advanced/The-Aspect-system.md) tutorial.
+about which you can learn in [this](The-Aspect-system) tutorial.
 ````kotlin
 package counter
 
@@ -128,4 +129,4 @@ class CounterEditorControl @ProvideImplementation(ControlFactory::class) constru
 }
 ````
 
-The [next](Basic-Editors.md) tutorial shows you how to implement a basic editor for arithmetic expressions.
+The [next](Basic-Editors) tutorial shows you how to implement a basic editor for arithmetic expressions.

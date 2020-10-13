@@ -36,4 +36,4 @@ afterEvaluate { build.finalizedBy(hextantPublish) }
 ````
 After having deployed your plugin, you can use the "Launch Hextant" run-configuration to launch Hextant.
 
-To learn about contexts and properties, checkout the next tutorial: [Contexts and Properties](Contexts-and-Properties.md).
+To learn about contexts and properties, checkout the next tutorial: [Contexts and Properties](Contexts-and-Properties).

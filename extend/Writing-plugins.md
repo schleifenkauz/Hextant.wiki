@@ -8,24 +8,24 @@ and are expected to know the Gradle build tool.
 ## Overview 
 
 It is recommended to read the individual articles in the following order:  
-- [Setting up Hextant locally](Setup.md).
-- [Understanding the architecture basic of Hextant](Architcture.md)
-- [Getting to know the basic editor type](Basic-Editors.md)
-- [Deploying plugins locally](Local-deployment.md)
-- [Contexts and properties](Contexts-and-Properties.md)
-- [Providing your editors with auto-completion](Auto-Completion.md)
-- [Adding commands to your editors](Commands.md)
-- [Getting to know the `reaktive`-api](The-reaktive-API.md)
-- [Getting to know the `validated`-api](The-validated-API.md)
-- [Adding inspections to your editors](Inspections.md)
-- [Configuring the looks of your editors via stylesheets](Stylesheets.md)
-- [JavaFX related topics](JavaFX-related-topics.md)
+- [Setting up Hextant locally](Setup).
+- [Understanding the architecture basic of Hextant](Architecture)
+- [Getting to know the basic editor type](Basic-Editors)
+- [Deploying plugins locally](Local-deployment)
+- [Contexts and properties](Contexts-and-Properties)
+- [Providing your editors with auto-completion](Auto-Completion)
+- [Adding commands to your editors](Commands)
+- [Getting to know the `reaktive`-api](The-reaktive-API)
+- [Getting to know the `validated`-api](The-validated-API)
+- [Adding inspections to your editors](Inspections)
+- [Configuring the looks of your editors via stylesheets](Stylesheets)
+- [JavaFX related topics](JavaFX-related-topics)
 
 There are also tutorials about more advanced and implementation-specific topics:  
-- [Implementing custom editors](advanced/Custom-editors.md)
-- [Snapshots and serializations](advanced/Snapshots-and-Serialization.md)
-- [More about the `validated`-API](advanced/More-about-the-validated-API.md)
-- [More about the `reaktive`-API](advanced/More-about-the-reaktive-API.md)
-- [The Aspect System](advanced/The-Aspect-system.md)
-- [More about the plugin initializer](advanced/More-about-the-plugin-initializer.md)
-- [Configurable and persistent properties](advanced/Configurable-and-persistent-properties.md)
+- [Implementing custom editors](Custom-editors)
+- [Snapshots and serializations](Snapshots-and-Serialization)
+- [More about the `validated`-API](More-about-the-validated-API)
+- [More about the `reaktive`-API](More-about-the-reaktive-API)
+- [The Aspect System](The-Aspect-system)
+- [More about the plugin initializer](More-about-the-plugin-initializer)
+- [Configurable and persistent properties](Configurable-and-persistent-properties)

@@ -132,4 +132,4 @@ class OperatorApplicationEditor(context: Context) : CompoundEditor<OperatorAppli
 }
 ````
 
-To learn how to automate the task of creating editors, visit the next tutorial: [Code-Generation annotations](Code-Generation-annotations.md).
+To learn how to automate the task of creating editors, visit the next tutorial: [Code-Generation annotations](Code-Generation-annotations).
