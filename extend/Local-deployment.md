@@ -16,8 +16,11 @@ Here is an example of how the `plugin.json`-file for the expression editor looks
   "initializer": "ExprPlugin"
 }
 ````
-For more information about the plugin info file, 
-look at the Json [schema](https://github.com/NKb03/Hextant/blob/master/hextant-plugins/common/src/main/resources/plugin-schema.json).  
+Perhaps the most important property is the `initializer`-field,
+as it tells the Hextant framework that whenever the plugin with the `id` "expr" is loaded,
+the class `ExprPlugin`, which must be a subclass of `hextant.core.plugin.PluginInitializer` should be applied.
+For more information about the plugin info file, look at the Json 
+[schema](https://github.com/NKb03/Hextant/blob/master/hextant-plugins/common/src/main/resources/plugin-schema.json).  
 The last step to deploy your plugin locally is to copy the Jar-file made by Gradle to the global plugin directory.
 It is located in the `hextant` directory directly under your user home directory.
 To automate this, you can add the following to your `build.gradle` and use the `hextantPublish`-task,

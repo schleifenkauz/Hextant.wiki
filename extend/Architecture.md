@@ -8,7 +8,7 @@ and trigger the different interactions of the editor when the user interacts wit
 All the editor views of one particular editor stay in sync,
 because when one of those views triggers an interaction,
 the editor notifies all of his views of the resulting change.  
-![Image couldn't be loaded](extend/mvc.png)    
+![Image couldn't be loaded](/resources/mvc.png)    
 
 Note that there is no arrow from the AST-node to one of the other components.
 This means that the syntax-model can be developed separately from the editors and editor views.  
