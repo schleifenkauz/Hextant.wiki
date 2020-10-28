@@ -7,47 +7,29 @@ For ``$kotlin_version`` you should use the most recent version of Kotlin.
 buildscript {
     repositories {
         mavenCentral()
+		mavenLocal()
         jcenter()
     }
-}
-
-apply plugin:  'java'
-apply plugin: 'kotlin'
-apply plugin: 'kotlin-kapt'
-
-repositories {
-    mavenCentral()
-    mavenLocal()
-    jcenter()
-    maven {
-        url 'https://oss.sonatype.org/content/repositories/snapshots'
+    dependencies {
+        classpath 'org.jetbrains.dokka:dokka-gradle-plugin:0.9.17'
+        classpath 'com.bmuschko:gradle-nexus-plugin:2.3.1'
     }
 }
 
-dependencies {
-    compileOnly "com.github.nkb03:hextant-core:$hextant_version"
-    testImplementation "com.github.nkb03:hextant-test:$hextant_version"
-    kapt "com.github.nkb03:hextant-codegen:$hextant_version"
-    compile "org.jetbrains.kotlin:kotlin-stdlib:$kotlin_version"
+plugins {
+	id 'org.jetbrains.kotlin.jvm' version '1.4.10'
+	id 'com.github.nkb03.hextant-plugin' version '0.1-SNAPSHOT'
 }
 
-kapt {
-    annotationProcessors("hextant.codegen.MainProcessor")
-    useBuildCache = true
-    correctErrorTypes = true
-}
-
-jar {
-    from {
-        configurations.compile.collect { it.isDirectory() ? it : zipTree(it) }
-    }
+hextant {
+	pluginId = 'example'
 }
 
 compileKotlin {
-    kotlinOptions.jvmTarget = "1.8"
+	kotlinOptions.jvmTarget = "1.8"
 }
 compileTestKotlin {
-    kotlinOptions.jvmTarget = "1.8"
+	kotlinOptions.jvmTarget = "1.8"
 }
 ````
 
